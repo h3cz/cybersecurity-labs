@@ -12,7 +12,7 @@ environment without putting production files or household services at risk.
 This was not a first encounter with UGOS. A newer Ugreen NAS already handles the
 production home stack. The retired box had an old, unhealthy boot state and entered
 Linux emergency mode because of a duplicate filesystem mount. That made it a good
-candidate for a clean lab role—not a reason to erase the old state recklessly.
+candidate for a clean lab role, not a reason to erase the old state recklessly.
 
 ## Threat model and guardrails
 
@@ -41,7 +41,7 @@ candidate for a clean lab role—not a reason to erase the old state recklessly.
 If a vendor appliance reaches emergency mode, record the visible error and stop.
 Repeated recovery attempts can destroy useful state. In this case the screen indicated
 a duplicate mount generated from the filesystem table, but the local root console was
-locked. The safe response was a separate install drive—not a blind filesystem rewrite.
+locked. The safe response was a separate install drive, not a blind filesystem rewrite.
 
 ### 2. Install Proxmox on the dedicated drive
 
@@ -78,7 +78,7 @@ internet scans and avoids creating a router-port-forwarding exception for a lab 
 ### 5. Start with one constrained container
 
 Create an unprivileged Debian container with modest limits. The initial configuration
-used two vCPUs, 2 GB RAM, and a small root disk—enough to learn without pretending a
+used two vCPUs, 2 GB RAM, and a small root disk, enough to learn without pretending a
 small NVMe is an enterprise cluster.
 
 Keep the first guest intentionally plain:
