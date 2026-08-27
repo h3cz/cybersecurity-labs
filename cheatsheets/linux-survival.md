@@ -78,6 +78,6 @@ find /etc -mtime -1 -type f 2>/dev/null
 
 ## Notes to self
 
-- `2>/dev/null` hides permission-denied noise — fine for browsing, but don't hide errors when you're debugging.
+- `2>/dev/null` hides permission-denied noise. Fine for browsing, but don't hide errors when you're debugging.
 - `man <command>` and `<command> --help` before guessing flags.
 - Read before you run. Especially anything with `sudo`, `rm`, or a pipe into a shell.

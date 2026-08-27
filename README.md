@@ -34,9 +34,9 @@ templates/    Reusable writeup and notes templates
 
 ## Start Here
 
-- [writeups/android-root-custom-rom-htc.md](writeups/android-root-custom-rom-htc.md) — where the curiosity started: rooting and flashing a custom ROM on a phone I owned, reframed through mobile-security concepts.
-- [cheatsheets/linux-survival.md](cheatsheets/linux-survival.md) — the Linux commands I reach for most.
-- [notes/linux-basics.md](notes/linux-basics.md) — study notes.
+- [writeups/android-root-custom-rom-htc.md](writeups/android-root-custom-rom-htc.md): where the curiosity started: rooting and flashing a custom ROM on a phone I owned, reframed through mobile-security concepts.
+- [cheatsheets/linux-survival.md](cheatsheets/linux-survival.md): the Linux commands I reach for most.
+- [notes/linux-basics.md](notes/linux-basics.md): study notes.
 - [writeups/reclaiming-a-retired-nas-proxmox-lab.md](writeups/reclaiming-a-retired-nas-proxmox-lab.md): rebuilding a retired NAS as a private, defensive Proxmox lab.
 
 ## Featured Topics
@@ -60,7 +60,7 @@ See [SECURITY.md](SECURITY.md) for the full policy.
 
 ## License
 
-[MIT](LICENSE) — notes and scripts are free to learn from and reuse.
+[MIT](LICENSE): notes and scripts are free to learn from and reuse.
 
 ---
 
